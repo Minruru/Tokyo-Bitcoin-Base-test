@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>東京比特幣基地一日遊 行程參考</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Add html2canvas library for capturing content as an image -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -1px;
+            top: 2.25rem; /* Vertically center with the icon */
+            bottom: -2rem; /* Extend below the card */
+            width: 2px;
+            background-color: #e5e7eb; /* gray-200 */
+        }
+        .timeline-item:last-child::before {
+            display: none; /* Hide the line for the last item */
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Download Button Container -->
+    <div class="container mx-auto max-w-3xl text-center py-4 px-4 sm:px-6 md:px-8">
+        <button id="downloadBtn" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 px-6 rounded-lg shadow-md transition duration-300 ease-in-out transform hover:scale-105">
+            下載行程為圖片
+        </button>
+    </div>
+
+    <!-- Itinerary Content to be captured -->
+    <div id="itineraryContent" class="container mx-auto p-4 sm:p-6 md:p-8 max-w-3xl bg-gray-100">
+
+        <!-- Header -->
+        <header class="text-center mb-10">
+            <h1 class="text-3xl md:text-4xl font-bold text-orange-500 mb-2">東京比特幣基地一日遊</h1>
+            <p class="text-lg text-gray-600">一個結合科技、文化與美食的充實旅程</p>
+        </header>
+
+        <!-- Timeline -->
+        <div class="relative">
+
+            <!-- Morning -->
+            <div class="timeline-item relative pl-12 pb-8">
+                <div class="absolute left-0 top-0 flex items-center justify-center w-9 h-9 bg-white border-2 border-orange-400 rounded-full">
+                    <span class="text-xl">☀️</span>
+                </div>
+                <div class="ml-4">
+                    <h2 class="text-xl font-bold text-gray-900 mb-1">早上：深入比特幣社群</h2>
+                    <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+                        <p class="text-gray-700">前往 <strong class="font-semibold text-orange-600">Tokyo Bitcoin Base</strong>，與當地的比特幣愛好者和產業專家見面，交流市場趨勢與最新技術發展。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Noon -->
+            <div class="timeline-item relative pl-12 pb-8">
+                <div class="absolute left-0 top-0 flex items-center justify-center w-9 h-9 bg-white border-2 border-orange-400 rounded-full">
+                    <span class="text-xl">🕛</span>
+                </div>
+                <div class="ml-4">
+                    <h2 class="text-xl font-bold text-gray-900 mb-1">中午：加密貨幣午餐體驗</h2>
+                    <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+                        <p class="text-gray-700">在 Tokyo Bitcoin Base 周遭尋找特色餐車用餐，體驗直接使用 <strong class="font-semibold text-orange-600">比特幣支付</strong> 的便利，享受一頓充滿科技感的午餐。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Afternoon -->
+            <div class="timeline-item relative pl-12 pb-8">
+                <div class="absolute left-0 top-0 flex items-center justify-center w-9 h-9 bg-white border-2 border-blue-400 rounded-full">
+                    <span class="text-xl">🏙️</span>
+                </div>
+                <div class="ml-4">
+                    <h2 class="text-xl font-bold text-gray-900 mb-1">下午：澀谷時尚文化探索</h2>
+                    <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+                        <p class="mb-4 text-gray-700">感受東京流行文化的中心，探索澀谷的經典與新潮景點：</p>
+                        <ul class="list-disc list-inside space-y-2 text-gray-600">
+                            <li><strong>忠犬八公像：</strong>與澀谷最著名的地標合影留念。</li>
+                            <li><strong>SHIBUYA 109：</strong>朝聖日本年輕人的時尚潮流聖地。</li>
+                            <li><strong>SHIBUYA SKY：</strong>登上觀景台，360度俯瞰東京壯觀市景。</li>
+                            <li><strong>宇宙天文台澀谷：</strong>在星象儀中享受片刻的寧靜與夢幻。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Evening -->
+            <div class="timeline-item relative pl-12 pb-8">
+                <div class="absolute left-0 top-0 flex items-center justify-center w-9 h-9 bg-white border-2 border-red-400 rounded-full">
+                    <span class="text-xl">🥩</span>
+                </div>
+                <div class="ml-4">
+                    <h2 class="text-xl font-bold text-gray-900 mb-1">傍晚：頂級燒肉饗宴</h2>
+                    <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+                        <p class="text-gray-700">前往 <strong class="font-semibold text-red-600">吟味焼肉 じゃんか 道玄坂</strong>，品嚐高品質的和牛燒肉，為一天的行程補充能量。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Night -->
+            <div class="timeline-item relative pl-12 pb-8">
+                <div class="absolute left-0 top-0 flex items-center justify-center w-9 h-9 bg-white border-2 border-purple-400 rounded-full">
+                    <span class="text-xl">🌙</span>
+                </div>
+                <div class="ml-4">
+                    <h2 class="text-xl font-bold text-gray-900 mb-1">晚上：秋葉原動漫電器巡禮</h2>
+                    <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+                        <ul class="list-disc list-inside space-y-2 text-gray-600">
+                            <li><strong>Radio會館 (ラジオ会館)：</strong>模型、動漫周邊的大本營，公仔、卡牌、主機設備都有賣，Xbox手把新品比台灣網購價便宜一些，但無保固。</li>
+                            <li><strong>駿河屋 (Surugaya)：</strong>日本知名的二手連鎖店，從模型、公仔、遊戲軟體到CD/DVD應有盡有，是挖寶的好去處。</li>
+                            <li><strong>E-Earphone總店：</strong>二手區擺了不少Sony XM系列與Technics az系列熱門藍芽耳機，價格實惠。Technics az80 B級二手只要2500台幣就能帶走、索尼大法好Sony XM5 B級二手價4-5000左右，新品也比台灣售價便宜，不過在日本購買不會有保固，請自行斟酌。</li>
+                        </ul>
+                        <div class="mt-4 p-3 bg-yellow-100 border-l-4 border-yellow-400 rounded-r-lg">
+                            <p class="text-sm text-yellow-800"><strong class="font-semibold">溫馨提醒：</strong>另外就是盡量別理會路旁招呼你進高價女僕咖啡廳的小姊姊，晚上有很多，大多是招呼當地下班後的上班族的。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center mt-6">
+            <p class="text-gray-500">祝您有趟愉快又充實的旅程！</p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript for download functionality -->
+    <script>
+        document.getElementById('downloadBtn').addEventListener('click', function() {
+            const itineraryElement = document.getElementById('itineraryContent');
+            const button = this;
+
+            // Give user feedback that something is happening
+            button.textContent = '圖片產生中...';
+            button.disabled = true;
+
+            html2canvas(itineraryElement, {
+                scale: 2, // Capture at higher resolution for better quality
+                useCORS: true,
+                backgroundColor: '#f3f4f6' // Explicitly set background color to match the page
+            }).then(canvas => {
+                // Create a temporary link to trigger the download
+                const link = document.createElement('a');
+                link.download = 'tokyo-bitcoin-itinerary.png';
+                link.href = canvas.toDataURL('image/png');
+                link.click();
+
+                // Reset the button to its original state
+                button.textContent = '下載行程為圖片';
+                button.disabled = false;
+            }).catch(err => {
+                console.error('圖片產生失敗!', err);
+                // Inform the user if something goes wrong
+                const messageBox = document.createElement('div');
+                messageBox.textContent = '抱歉，圖片產生失敗，請稍後再試。';
+                messageBox.style.position = 'fixed';
+                messageBox.style.top = '20px';
+                messageBox.style.left = '50%';
+                messageBox.style.transform = 'translateX(-50%)';
+                messageBox.style.padding = '10px 20px';
+                messageBox.style.backgroundColor = '#f87171';
+                messageBox.style.color = 'white';
+                messageBox.style.borderRadius = '8px';
+                document.body.appendChild(messageBox);
+                setTimeout(() => messageBox.remove(), 3000);
+                
+                // Reset the button to its original state
+                button.textContent = '下載行程為圖片';
+                button.disabled = false;
+            });
+        });
+    </script>
+</body>
+</html>
+
